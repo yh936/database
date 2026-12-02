@@ -1,0 +1,2117 @@
+<PAMDataset>
+  <Metadata domain="IMAGE_STRUCTURE">
+    <MDI key="INTERLEAVE">LINE</MDI>
+  </Metadata>
+  <Metadata>
+    <MDI key="Band_100">FLAASH (Layer (Gainoff (Band 100:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (810.358521 Nanometers)</MDI>
+    <MDI key="Band_101">FLAASH (Layer (Gainoff (Band 101:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (814.634399 Nanometers)</MDI>
+    <MDI key="Band_102">FLAASH (Layer (Gainoff (Band 102:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (818.910278 Nanometers)</MDI>
+    <MDI key="Band_103">FLAASH (Layer (Gainoff (Band 103:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (823.186218 Nanometers)</MDI>
+    <MDI key="Band_104">FLAASH (Layer (Gainoff (Band 104:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (827.462097 Nanometers)</MDI>
+    <MDI key="Band_105">FLAASH (Layer (Gainoff (Band 105:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (831.737976 Nanometers)</MDI>
+    <MDI key="Band_106">FLAASH (Layer (Gainoff (Band 106:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (836.013916 Nanometers)</MDI>
+    <MDI key="Band_107">FLAASH (Layer (Gainoff (Band 107:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (840.289795 Nanometers)</MDI>
+    <MDI key="Band_108">FLAASH (Layer (Gainoff (Band 108:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (844.565674 Nanometers)</MDI>
+    <MDI key="Band_109">FLAASH (Layer (Gainoff (Band 109:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (848.841492 Nanometers)</MDI>
+    <MDI key="Band_10">FLAASH (Layer (Gainoff (Band 10:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (425.528412 Nanometers)</MDI>
+    <MDI key="Band_110">FLAASH (Layer (Gainoff (Band 110:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (853.117371 Nanometers)</MDI>
+    <MDI key="Band_111">FLAASH (Layer (Gainoff (Band 111:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (857.393311 Nanometers)</MDI>
+    <MDI key="Band_112">FLAASH (Layer (Gainoff (Band 112:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (861.669189 Nanometers)</MDI>
+    <MDI key="Band_113">FLAASH (Layer (Gainoff (Band 113:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (865.945129 Nanometers)</MDI>
+    <MDI key="Band_114">FLAASH (Layer (Gainoff (Band 114:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (870.221008 Nanometers)</MDI>
+    <MDI key="Band_115">FLAASH (Layer (Gainoff (Band 115:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (874.496887 Nanometers)</MDI>
+    <MDI key="Band_116">FLAASH (Layer (Gainoff (Band 116:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (878.772827 Nanometers)</MDI>
+    <MDI key="Band_117">FLAASH (Layer (Gainoff (Band 117:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (883.048706 Nanometers)</MDI>
+    <MDI key="Band_118">FLAASH (Layer (Gainoff (Band 118:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (887.324585 Nanometers)</MDI>
+    <MDI key="Band_119">FLAASH (Layer (Gainoff (Band 119:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (891.600525 Nanometers)</MDI>
+    <MDI key="Band_11">FLAASH (Layer (Gainoff (Band 11:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (429.804199 Nanometers)</MDI>
+    <MDI key="Band_120">FLAASH (Layer (Gainoff (Band 120:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (895.876282 Nanometers)</MDI>
+    <MDI key="Band_121">FLAASH (Layer (Gainoff (Band 121:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (900.152222 Nanometers)</MDI>
+    <MDI key="Band_122">FLAASH (Layer (Gainoff (Band 122:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (904.428101 Nanometers)</MDI>
+    <MDI key="Band_123">FLAASH (Layer (Gainoff (Band 123:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (908.703979 Nanometers)</MDI>
+    <MDI key="Band_124">FLAASH (Layer (Gainoff (Band 124:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (912.979919 Nanometers)</MDI>
+    <MDI key="Band_125">FLAASH (Layer (Gainoff (Band 125:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (917.255798 Nanometers)</MDI>
+    <MDI key="Band_126">FLAASH (Layer (Gainoff (Band 126:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (921.531677 Nanometers)</MDI>
+    <MDI key="Band_127">FLAASH (Layer (Gainoff (Band 127:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (925.807617 Nanometers)</MDI>
+    <MDI key="Band_128">FLAASH (Layer (Gainoff (Band 128:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (930.083496 Nanometers)</MDI>
+    <MDI key="Band_129">FLAASH (Layer (Gainoff (Band 129:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (934.359375 Nanometers)</MDI>
+    <MDI key="Band_12">FLAASH (Layer (Gainoff (Band 12:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (434.080109 Nanometers)</MDI>
+    <MDI key="Band_130">FLAASH (Layer (Gainoff (Band 130:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (938.635315 Nanometers)</MDI>
+    <MDI key="Band_131">FLAASH (Layer (Gainoff (Band 131:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (942.911072 Nanometers)</MDI>
+    <MDI key="Band_132">FLAASH (Layer (Gainoff (Band 132:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (947.187012 Nanometers)</MDI>
+    <MDI key="Band_133">FLAASH (Layer (Gainoff (Band 133:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (951.462891 Nanometers)</MDI>
+    <MDI key="Band_134">FLAASH (Layer (Gainoff (Band 134:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (955.738770 Nanometers)</MDI>
+    <MDI key="Band_135">FLAASH (Layer (Gainoff (Band 135:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (960.014709 Nanometers)</MDI>
+    <MDI key="Band_136">FLAASH (Layer (Gainoff (Band 136:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (964.290588 Nanometers)</MDI>
+    <MDI key="Band_137">FLAASH (Layer (Gainoff (Band 137:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (968.566528 Nanometers)</MDI>
+    <MDI key="Band_138">FLAASH (Layer (Gainoff (Band 138:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (972.842407 Nanometers)</MDI>
+    <MDI key="Band_139">FLAASH (Layer (Gainoff (Band 139:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (977.118286 Nanometers)</MDI>
+    <MDI key="Band_13">FLAASH (Layer (Gainoff (Band 13:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (438.355988 Nanometers)</MDI>
+    <MDI key="Band_140">FLAASH (Layer (Gainoff (Band 140:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (981.394226 Nanometers)</MDI>
+    <MDI key="Band_141">FLAASH (Layer (Gainoff (Band 141:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (985.670105 Nanometers)</MDI>
+    <MDI key="Band_142">FLAASH (Layer (Gainoff (Band 142:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (989.945923 Nanometers)</MDI>
+    <MDI key="Band_143">FLAASH (Layer (Gainoff (Band 143:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (994.221802 Nanometers)</MDI>
+    <MDI key="Band_144">FLAASH (Layer (Gainoff (Band 144:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (998.497681 Nanometers)</MDI>
+    <MDI key="Band_145">FLAASH (Layer (Gainoff (Band 145:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (1002.773987 Nanometers)</MDI>
+    <MDI key="Band_146">FLAASH (Layer (Gainoff (Band 146:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (1007.049988 Nanometers)</MDI>
+    <MDI key="Band_147">FLAASH (Layer (Gainoff (Band 147:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (1011.325012 Nanometers)</MDI>
+    <MDI key="Band_148">FLAASH (Layer (Gainoff (Band 148:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (1015.601013 Nanometers)</MDI>
+    <MDI key="Band_149">FLAASH (Layer (Gainoff (Band 149:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (1019.877014 Nanometers)</MDI>
+    <MDI key="Band_14">FLAASH (Layer (Gainoff (Band 14:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (442.631897 Nanometers)</MDI>
+    <MDI key="Band_150">FLAASH (Layer (Gainoff (Band 150:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (1024.152954 Nanometers)</MDI>
+    <MDI key="Band_151">FLAASH (Layer (Gainoff (Band 4:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1034.250000 Nanometers)</MDI>
+    <MDI key="Band_152">FLAASH (Layer (Gainoff (Band 5:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1042.666992 Nanometers)</MDI>
+    <MDI key="Band_153">FLAASH (Layer (Gainoff (Band 6:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1051.083984 Nanometers)</MDI>
+    <MDI key="Band_154">FLAASH (Layer (Gainoff (Band 7:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1059.500000 Nanometers)</MDI>
+    <MDI key="Band_155">FLAASH (Layer (Gainoff (Band 8:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1067.916992 Nanometers)</MDI>
+    <MDI key="Band_156">FLAASH (Layer (Gainoff (Band 9:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1076.333008 Nanometers)</MDI>
+    <MDI key="Band_157">FLAASH (Layer (Gainoff (Band 10:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1084.750000 Nanometers)</MDI>
+    <MDI key="Band_158">FLAASH (Layer (Gainoff (Band 11:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1093.166992 Nanometers)</MDI>
+    <MDI key="Band_159">FLAASH (Layer (Gainoff (Band 12:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1101.583008 Nanometers)</MDI>
+    <MDI key="Band_15">FLAASH (Layer (Gainoff (Band 15:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (446.907806 Nanometers)</MDI>
+    <MDI key="Band_160">FLAASH (Layer (Gainoff (Band 13:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1110.000000 Nanometers)</MDI>
+    <MDI key="Band_161">FLAASH (Layer (Gainoff (Band 14:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1118.416992 Nanometers)</MDI>
+    <MDI key="Band_162">FLAASH (Layer (Gainoff (Band 15:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1126.833008 Nanometers)</MDI>
+    <MDI key="Band_163">FLAASH (Layer (Gainoff (Band 16:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1135.250000 Nanometers)</MDI>
+    <MDI key="Band_164">FLAASH (Layer (Gainoff (Band 17:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1143.666016 Nanometers)</MDI>
+    <MDI key="Band_165">FLAASH (Layer (Gainoff (Band 18:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1152.083008 Nanometers)</MDI>
+    <MDI key="Band_166">FLAASH (Layer (Gainoff (Band 19:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1160.500000 Nanometers)</MDI>
+    <MDI key="Band_167">FLAASH (Layer (Gainoff (Band 20:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1168.916016 Nanometers)</MDI>
+    <MDI key="Band_168">FLAASH (Layer (Gainoff (Band 21:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1177.333008 Nanometers)</MDI>
+    <MDI key="Band_169">FLAASH (Layer (Gainoff (Band 22:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1185.750000 Nanometers)</MDI>
+    <MDI key="Band_16">FLAASH (Layer (Gainoff (Band 16:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (451.183685 Nanometers)</MDI>
+    <MDI key="Band_170">FLAASH (Layer (Gainoff (Band 23:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1194.166016 Nanometers)</MDI>
+    <MDI key="Band_171">FLAASH (Layer (Gainoff (Band 24:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1202.583008 Nanometers)</MDI>
+    <MDI key="Band_172">FLAASH (Layer (Gainoff (Band 25:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1210.999023 Nanometers)</MDI>
+    <MDI key="Band_173">FLAASH (Layer (Gainoff (Band 26:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1219.416016 Nanometers)</MDI>
+    <MDI key="Band_174">FLAASH (Layer (Gainoff (Band 27:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1227.833008 Nanometers)</MDI>
+    <MDI key="Band_175">FLAASH (Layer (Gainoff (Band 28:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1236.249023 Nanometers)</MDI>
+    <MDI key="Band_176">FLAASH (Layer (Gainoff (Band 29:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1244.666016 Nanometers)</MDI>
+    <MDI key="Band_177">FLAASH (Layer (Gainoff (Band 30:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1253.083008 Nanometers)</MDI>
+    <MDI key="Band_178">FLAASH (Layer (Gainoff (Band 31:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1261.499023 Nanometers)</MDI>
+    <MDI key="Band_179">FLAASH (Layer (Gainoff (Band 32:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1269.916016 Nanometers)</MDI>
+    <MDI key="Band_17">FLAASH (Layer (Gainoff (Band 17:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (455.459595 Nanometers)</MDI>
+    <MDI key="Band_180">FLAASH (Layer (Gainoff (Band 33:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1278.332031 Nanometers)</MDI>
+    <MDI key="Band_181">FLAASH (Layer (Gainoff (Band 34:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1286.749023 Nanometers)</MDI>
+    <MDI key="Band_182">FLAASH (Layer (Gainoff (Band 35:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1295.166016 Nanometers)</MDI>
+    <MDI key="Band_183">FLAASH (Layer (Gainoff (Band 36:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1303.582031 Nanometers)</MDI>
+    <MDI key="Band_184">FLAASH (Layer (Gainoff (Band 37:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1311.999023 Nanometers)</MDI>
+    <MDI key="Band_185">FLAASH (Layer (Gainoff (Band 38:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1320.416016 Nanometers)</MDI>
+    <MDI key="Band_186">FLAASH (Layer (Gainoff (Band 39:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1328.832031 Nanometers)</MDI>
+    <MDI key="Band_187">FLAASH (Layer (Gainoff (Band 40:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1337.249023 Nanometers)</MDI>
+    <MDI key="Band_188">FLAASH (Layer (Gainoff (Band 41:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1345.665039 Nanometers)</MDI>
+    <MDI key="Band_189">FLAASH (Layer (Gainoff (Band 52:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1438.248047 Nanometers)</MDI>
+    <MDI key="Band_18">FLAASH (Layer (Gainoff (Band 18:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (459.735504 Nanometers)</MDI>
+    <MDI key="Band_190">FLAASH (Layer (Gainoff (Band 53:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1446.665039 Nanometers)</MDI>
+    <MDI key="Band_191">FLAASH (Layer (Gainoff (Band 54:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1455.082031 Nanometers)</MDI>
+    <MDI key="Band_192">FLAASH (Layer (Gainoff (Band 55:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1463.498047 Nanometers)</MDI>
+    <MDI key="Band_193">FLAASH (Layer (Gainoff (Band 56:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1471.915039 Nanometers)</MDI>
+    <MDI key="Band_194">FLAASH (Layer (Gainoff (Band 57:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1480.332031 Nanometers)</MDI>
+    <MDI key="Band_195">FLAASH (Layer (Gainoff (Band 58:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1488.748047 Nanometers)</MDI>
+    <MDI key="Band_196">FLAASH (Layer (Gainoff (Band 59:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1497.165039 Nanometers)</MDI>
+    <MDI key="Band_197">FLAASH (Layer (Gainoff (Band 60:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1505.581055 Nanometers)</MDI>
+    <MDI key="Band_198">FLAASH (Layer (Gainoff (Band 61:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1513.998047 Nanometers)</MDI>
+    <MDI key="Band_199">FLAASH (Layer (Gainoff (Band 62:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1522.415039 Nanometers)</MDI>
+    <MDI key="Band_19">FLAASH (Layer (Gainoff (Band 19:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (464.011414 Nanometers)</MDI>
+    <MDI key="Band_1">FLAASH (Layer (Gainoff (Band 1:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (387.045288 Nanometers)</MDI>
+    <MDI key="Band_200">FLAASH (Layer (Gainoff (Band 63:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1530.831055 Nanometers)</MDI>
+    <MDI key="Band_201">FLAASH (Layer (Gainoff (Band 64:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1539.248047 Nanometers)</MDI>
+    <MDI key="Band_202">FLAASH (Layer (Gainoff (Band 65:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1547.665039 Nanometers)</MDI>
+    <MDI key="Band_203">FLAASH (Layer (Gainoff (Band 66:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1556.081055 Nanometers)</MDI>
+    <MDI key="Band_204">FLAASH (Layer (Gainoff (Band 67:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1564.498047 Nanometers)</MDI>
+    <MDI key="Band_205">FLAASH (Layer (Gainoff (Band 68:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1572.913940 Nanometers)</MDI>
+    <MDI key="Band_206">FLAASH (Layer (Gainoff (Band 69:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1581.331055 Nanometers)</MDI>
+    <MDI key="Band_207">FLAASH (Layer (Gainoff (Band 70:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1589.748047 Nanometers)</MDI>
+    <MDI key="Band_208">FLAASH (Layer (Gainoff (Band 71:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1598.163940 Nanometers)</MDI>
+    <MDI key="Band_209">FLAASH (Layer (Gainoff (Band 72:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1606.581055 Nanometers)</MDI>
+    <MDI key="Band_20">FLAASH (Layer (Gainoff (Band 20:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (468.287292 Nanometers)</MDI>
+    <MDI key="Band_210">FLAASH (Layer (Gainoff (Band 73:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1614.998047 Nanometers)</MDI>
+    <MDI key="Band_211">FLAASH (Layer (Gainoff (Band 74:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1623.413940 Nanometers)</MDI>
+    <MDI key="Band_212">FLAASH (Layer (Gainoff (Band 75:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1631.831055 Nanometers)</MDI>
+    <MDI key="Band_213">FLAASH (Layer (Gainoff (Band 76:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1640.246948 Nanometers)</MDI>
+    <MDI key="Band_214">FLAASH (Layer (Gainoff (Band 77:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1648.663940 Nanometers)</MDI>
+    <MDI key="Band_215">FLAASH (Layer (Gainoff (Band 78:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1657.081055 Nanometers)</MDI>
+    <MDI key="Band_216">FLAASH (Layer (Gainoff (Band 79:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1665.496948 Nanometers)</MDI>
+    <MDI key="Band_217">FLAASH (Layer (Gainoff (Band 80:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1673.913940 Nanometers)</MDI>
+    <MDI key="Band_218">FLAASH (Layer (Gainoff (Band 81:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1682.331055 Nanometers)</MDI>
+    <MDI key="Band_219">FLAASH (Layer (Gainoff (Band 82:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1690.746948 Nanometers)</MDI>
+    <MDI key="Band_21">FLAASH (Layer (Gainoff (Band 21:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (472.563202 Nanometers)</MDI>
+    <MDI key="Band_220">FLAASH (Layer (Gainoff (Band 83:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1699.163940 Nanometers)</MDI>
+    <MDI key="Band_221">FLAASH (Layer (Gainoff (Band 84:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1707.579956 Nanometers)</MDI>
+    <MDI key="Band_222">FLAASH (Layer (Gainoff (Band 85:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1715.996948 Nanometers)</MDI>
+    <MDI key="Band_223">FLAASH (Layer (Gainoff (Band 86:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1724.413940 Nanometers)</MDI>
+    <MDI key="Band_224">FLAASH (Layer (Gainoff (Band 87:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1732.829956 Nanometers)</MDI>
+    <MDI key="Band_225">FLAASH (Layer (Gainoff (Band 88:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1741.246948 Nanometers)</MDI>
+    <MDI key="Band_226">FLAASH (Layer (Gainoff (Band 89:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1749.663940 Nanometers)</MDI>
+    <MDI key="Band_227">FLAASH (Layer (Gainoff (Band 90:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1758.079956 Nanometers)</MDI>
+    <MDI key="Band_228">FLAASH (Layer (Gainoff (Band 91:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1766.496948 Nanometers)</MDI>
+    <MDI key="Band_229">FLAASH (Layer (Gainoff (Band 92:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1774.912964 Nanometers)</MDI>
+    <MDI key="Band_22">FLAASH (Layer (Gainoff (Band 22:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (476.838989 Nanometers)</MDI>
+    <MDI key="Band_230">FLAASH (Layer (Gainoff (Band 93:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1783.329956 Nanometers)</MDI>
+    <MDI key="Band_231">FLAASH (Layer (Gainoff (Band 94:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1791.746948 Nanometers)</MDI>
+    <MDI key="Band_232">FLAASH (Layer (Gainoff (Band 95:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1800.162964 Nanometers)</MDI>
+    <MDI key="Band_233">FLAASH (Layer (Gainoff (Band 96:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1808.579956 Nanometers)</MDI>
+    <MDI key="Band_234">FLAASH (Layer (Gainoff (Band 97:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1816.996948 Nanometers)</MDI>
+    <MDI key="Band_235">FLAASH (Layer (Gainoff (Band 98:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1825.412964 Nanometers)</MDI>
+    <MDI key="Band_236">FLAASH (Layer (Gainoff (Band 110:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1926.412964 Nanometers)</MDI>
+    <MDI key="Band_237">FLAASH (Layer (Gainoff (Band 111:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1934.828979 Nanometers)</MDI>
+    <MDI key="Band_238">FLAASH (Layer (Gainoff (Band 112:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1943.245972 Nanometers)</MDI>
+    <MDI key="Band_239">FLAASH (Layer (Gainoff (Band 113:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1951.662964 Nanometers)</MDI>
+    <MDI key="Band_23">FLAASH (Layer (Gainoff (Band 23:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (481.114899 Nanometers)</MDI>
+    <MDI key="Band_240">FLAASH (Layer (Gainoff (Band 114:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1960.078979 Nanometers)</MDI>
+    <MDI key="Band_241">FLAASH (Layer (Gainoff (Band 115:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1968.495972 Nanometers)</MDI>
+    <MDI key="Band_242">FLAASH (Layer (Gainoff (Band 116:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1976.912964 Nanometers)</MDI>
+    <MDI key="Band_243">FLAASH (Layer (Gainoff (Band 117:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1985.328979 Nanometers)</MDI>
+    <MDI key="Band_244">FLAASH (Layer (Gainoff (Band 118:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1993.745972 Nanometers)</MDI>
+    <MDI key="Band_245">FLAASH (Layer (Gainoff (Band 119:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2002.161987 Nanometers)</MDI>
+    <MDI key="Band_246">FLAASH (Layer (Gainoff (Band 120:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2010.578979 Nanometers)</MDI>
+    <MDI key="Band_247">FLAASH (Layer (Gainoff (Band 121:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2018.995972 Nanometers)</MDI>
+    <MDI key="Band_248">FLAASH (Layer (Gainoff (Band 122:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2027.411987 Nanometers)</MDI>
+    <MDI key="Band_249">FLAASH (Layer (Gainoff (Band 123:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2035.828979 Nanometers)</MDI>
+    <MDI key="Band_24">FLAASH (Layer (Gainoff (Band 24:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (485.390808 Nanometers)</MDI>
+    <MDI key="Band_250">FLAASH (Layer (Gainoff (Band 124:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2044.245972 Nanometers)</MDI>
+    <MDI key="Band_251">FLAASH (Layer (Gainoff (Band 125:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2052.662109 Nanometers)</MDI>
+    <MDI key="Band_252">FLAASH (Layer (Gainoff (Band 126:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2061.079102 Nanometers)</MDI>
+    <MDI key="Band_253">FLAASH (Layer (Gainoff (Band 127:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2069.495117 Nanometers)</MDI>
+    <MDI key="Band_254">FLAASH (Layer (Gainoff (Band 128:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2077.912109 Nanometers)</MDI>
+    <MDI key="Band_255">FLAASH (Layer (Gainoff (Band 129:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2086.329102 Nanometers)</MDI>
+    <MDI key="Band_256">FLAASH (Layer (Gainoff (Band 130:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2094.745117 Nanometers)</MDI>
+    <MDI key="Band_257">FLAASH (Layer (Gainoff (Band 131:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2103.162109 Nanometers)</MDI>
+    <MDI key="Band_258">FLAASH (Layer (Gainoff (Band 132:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2111.579102 Nanometers)</MDI>
+    <MDI key="Band_259">FLAASH (Layer (Gainoff (Band 133:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2119.995117 Nanometers)</MDI>
+    <MDI key="Band_25">FLAASH (Layer (Gainoff (Band 25:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (489.666687 Nanometers)</MDI>
+    <MDI key="Band_260">FLAASH (Layer (Gainoff (Band 134:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2128.412109 Nanometers)</MDI>
+    <MDI key="Band_261">FLAASH (Layer (Gainoff (Band 135:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2136.827881 Nanometers)</MDI>
+    <MDI key="Band_262">FLAASH (Layer (Gainoff (Band 136:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2145.245117 Nanometers)</MDI>
+    <MDI key="Band_263">FLAASH (Layer (Gainoff (Band 137:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2153.662109 Nanometers)</MDI>
+    <MDI key="Band_264">FLAASH (Layer (Gainoff (Band 138:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2162.077881 Nanometers)</MDI>
+    <MDI key="Band_265">FLAASH (Layer (Gainoff (Band 139:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2170.495117 Nanometers)</MDI>
+    <MDI key="Band_266">FLAASH (Layer (Gainoff (Band 140:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2178.912109 Nanometers)</MDI>
+    <MDI key="Band_267">FLAASH (Layer (Gainoff (Band 141:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2187.327881 Nanometers)</MDI>
+    <MDI key="Band_268">FLAASH (Layer (Gainoff (Band 142:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2195.745117 Nanometers)</MDI>
+    <MDI key="Band_269">FLAASH (Layer (Gainoff (Band 143:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2204.160889 Nanometers)</MDI>
+    <MDI key="Band_26">FLAASH (Layer (Gainoff (Band 26:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (493.942596 Nanometers)</MDI>
+    <MDI key="Band_270">FLAASH (Layer (Gainoff (Band 144:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2212.577881 Nanometers)</MDI>
+    <MDI key="Band_271">FLAASH (Layer (Gainoff (Band 145:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2220.995117 Nanometers)</MDI>
+    <MDI key="Band_272">FLAASH (Layer (Gainoff (Band 146:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2229.410889 Nanometers)</MDI>
+    <MDI key="Band_273">FLAASH (Layer (Gainoff (Band 147:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2237.827881 Nanometers)</MDI>
+    <MDI key="Band_274">FLAASH (Layer (Gainoff (Band 148:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2246.245117 Nanometers)</MDI>
+    <MDI key="Band_275">FLAASH (Layer (Gainoff (Band 149:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2254.660889 Nanometers)</MDI>
+    <MDI key="Band_276">FLAASH (Layer (Gainoff (Band 150:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2263.077881 Nanometers)</MDI>
+    <MDI key="Band_277">FLAASH (Layer (Gainoff (Band 151:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2271.493896 Nanometers)</MDI>
+    <MDI key="Band_278">FLAASH (Layer (Gainoff (Band 152:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2279.910889 Nanometers)</MDI>
+    <MDI key="Band_279">FLAASH (Layer (Gainoff (Band 153:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2288.327881 Nanometers)</MDI>
+    <MDI key="Band_27">FLAASH (Layer (Gainoff (Band 27:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (498.218506 Nanometers)</MDI>
+    <MDI key="Band_280">FLAASH (Layer (Gainoff (Band 154:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2296.743896 Nanometers)</MDI>
+    <MDI key="Band_281">FLAASH (Layer (Gainoff (Band 155:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2305.160889 Nanometers)</MDI>
+    <MDI key="Band_282">FLAASH (Layer (Gainoff (Band 156:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2313.577881 Nanometers)</MDI>
+    <MDI key="Band_283">FLAASH (Layer (Gainoff (Band 157:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2321.993896 Nanometers)</MDI>
+    <MDI key="Band_284">FLAASH (Layer (Gainoff (Band 158:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2330.410889 Nanometers)</MDI>
+    <MDI key="Band_285">FLAASH (Layer (Gainoff (Band 159:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2338.826904 Nanometers)</MDI>
+    <MDI key="Band_286">FLAASH (Layer (Gainoff (Band 160:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2347.243896 Nanometers)</MDI>
+    <MDI key="Band_287">FLAASH (Layer (Gainoff (Band 161:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2355.660889 Nanometers)</MDI>
+    <MDI key="Band_288">FLAASH (Layer (Gainoff (Band 162:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2364.076904 Nanometers)</MDI>
+    <MDI key="Band_289">FLAASH (Layer (Gainoff (Band 163:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2372.493896 Nanometers)</MDI>
+    <MDI key="Band_28">FLAASH (Layer (Gainoff (Band 28:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (502.494385 Nanometers)</MDI>
+    <MDI key="Band_290">FLAASH (Layer (Gainoff (Band 164:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2380.910889 Nanometers)</MDI>
+    <MDI key="Band_291">FLAASH (Layer (Gainoff (Band 165:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2389.326904 Nanometers)</MDI>
+    <MDI key="Band_292">FLAASH (Layer (Gainoff (Band 166:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2397.743896 Nanometers)</MDI>
+    <MDI key="Band_293">FLAASH (Layer (Gainoff (Band 167:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2406.159912 Nanometers)</MDI>
+    <MDI key="Band_294">FLAASH (Layer (Gainoff (Band 168:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2414.576904 Nanometers)</MDI>
+    <MDI key="Band_295">FLAASH (Layer (Gainoff (Band 169:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2422.993896 Nanometers)</MDI>
+    <MDI key="Band_296">FLAASH (Layer (Gainoff (Band 170:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2431.409912 Nanometers)</MDI>
+    <MDI key="Band_297">FLAASH (Layer (Gainoff (Band 171:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2439.826904 Nanometers)</MDI>
+    <MDI key="Band_298">FLAASH (Layer (Gainoff (Band 172:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2448.243896 Nanometers)</MDI>
+    <MDI key="Band_299">FLAASH (Layer (Gainoff (Band 173:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2456.659912 Nanometers)</MDI>
+    <MDI key="Band_29">FLAASH (Layer (Gainoff (Band 29:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (506.770294 Nanometers)</MDI>
+    <MDI key="Band_2">FLAASH (Layer (Gainoff (Band 2:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (391.321198 Nanometers)</MDI>
+    <MDI key="Band_300">FLAASH (Layer (Gainoff (Band 174:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2465.076904 Nanometers)</MDI>
+    <MDI key="Band_301">FLAASH (Layer (Gainoff (Band 175:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2473.493896 Nanometers)</MDI>
+    <MDI key="Band_30">FLAASH (Layer (Gainoff (Band 30:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (511.046204 Nanometers)</MDI>
+    <MDI key="Band_31">FLAASH (Layer (Gainoff (Band 31:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (515.322083 Nanometers)</MDI>
+    <MDI key="Band_32">FLAASH (Layer (Gainoff (Band 32:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (519.598022 Nanometers)</MDI>
+    <MDI key="Band_33">FLAASH (Layer (Gainoff (Band 33:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (523.873779 Nanometers)</MDI>
+    <MDI key="Band_34">FLAASH (Layer (Gainoff (Band 34:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (528.149719 Nanometers)</MDI>
+    <MDI key="Band_35">FLAASH (Layer (Gainoff (Band 35:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (532.425598 Nanometers)</MDI>
+    <MDI key="Band_36">FLAASH (Layer (Gainoff (Band 36:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (536.701477 Nanometers)</MDI>
+    <MDI key="Band_37">FLAASH (Layer (Gainoff (Band 37:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (540.977417 Nanometers)</MDI>
+    <MDI key="Band_38">FLAASH (Layer (Gainoff (Band 38:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (545.253296 Nanometers)</MDI>
+    <MDI key="Band_39">FLAASH (Layer (Gainoff (Band 39:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (549.529175 Nanometers)</MDI>
+    <MDI key="Band_3">FLAASH (Layer (Gainoff (Band 3:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (395.597107 Nanometers)</MDI>
+    <MDI key="Band_40">FLAASH (Layer (Gainoff (Band 40:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (553.805115 Nanometers)</MDI>
+    <MDI key="Band_41">FLAASH (Layer (Gainoff (Band 41:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (558.080994 Nanometers)</MDI>
+    <MDI key="Band_42">FLAASH (Layer (Gainoff (Band 42:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (562.356873 Nanometers)</MDI>
+    <MDI key="Band_43">FLAASH (Layer (Gainoff (Band 43:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (566.632813 Nanometers)</MDI>
+    <MDI key="Band_44">FLAASH (Layer (Gainoff (Band 44:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (570.908630 Nanometers)</MDI>
+    <MDI key="Band_45">FLAASH (Layer (Gainoff (Band 45:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (575.184509 Nanometers)</MDI>
+    <MDI key="Band_46">FLAASH (Layer (Gainoff (Band 46:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (579.460388 Nanometers)</MDI>
+    <MDI key="Band_47">FLAASH (Layer (Gainoff (Band 47:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (583.736328 Nanometers)</MDI>
+    <MDI key="Band_48">FLAASH (Layer (Gainoff (Band 48:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (588.012207 Nanometers)</MDI>
+    <MDI key="Band_49">FLAASH (Layer (Gainoff (Band 49:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (592.288086 Nanometers)</MDI>
+    <MDI key="Band_4">FLAASH (Layer (Gainoff (Band 4:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (399.872986 Nanometers)</MDI>
+    <MDI key="Band_50">FLAASH (Layer (Gainoff (Band 50:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (596.564026 Nanometers)</MDI>
+    <MDI key="Band_51">FLAASH (Layer (Gainoff (Band 51:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (600.839905 Nanometers)</MDI>
+    <MDI key="Band_52">FLAASH (Layer (Gainoff (Band 52:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (605.115784 Nanometers)</MDI>
+    <MDI key="Band_53">FLAASH (Layer (Gainoff (Band 53:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (609.391724 Nanometers)</MDI>
+    <MDI key="Band_54">FLAASH (Layer (Gainoff (Band 54:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (613.667603 Nanometers)</MDI>
+    <MDI key="Band_55">FLAASH (Layer (Gainoff (Band 55:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (617.943420 Nanometers)</MDI>
+    <MDI key="Band_56">FLAASH (Layer (Gainoff (Band 56:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (622.219299 Nanometers)</MDI>
+    <MDI key="Band_57">FLAASH (Layer (Gainoff (Band 57:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (626.495178 Nanometers)</MDI>
+    <MDI key="Band_58">FLAASH (Layer (Gainoff (Band 58:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (630.771118 Nanometers)</MDI>
+    <MDI key="Band_59">FLAASH (Layer (Gainoff (Band 59:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (635.046997 Nanometers)</MDI>
+    <MDI key="Band_5">FLAASH (Layer (Gainoff (Band 5:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (404.148895 Nanometers)</MDI>
+    <MDI key="Band_60">FLAASH (Layer (Gainoff (Band 60:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (639.322876 Nanometers)</MDI>
+    <MDI key="Band_61">FLAASH (Layer (Gainoff (Band 61:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (643.598816 Nanometers)</MDI>
+    <MDI key="Band_62">FLAASH (Layer (Gainoff (Band 62:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (647.874695 Nanometers)</MDI>
+    <MDI key="Band_63">FLAASH (Layer (Gainoff (Band 63:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (652.150574 Nanometers)</MDI>
+    <MDI key="Band_64">FLAASH (Layer (Gainoff (Band 64:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (656.426514 Nanometers)</MDI>
+    <MDI key="Band_65">FLAASH (Layer (Gainoff (Band 65:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (660.702393 Nanometers)</MDI>
+    <MDI key="Band_66">FLAASH (Layer (Gainoff (Band 66:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (664.978210 Nanometers)</MDI>
+    <MDI key="Band_67">FLAASH (Layer (Gainoff (Band 67:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (669.254089 Nanometers)</MDI>
+    <MDI key="Band_68">FLAASH (Layer (Gainoff (Band 68:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (673.530029 Nanometers)</MDI>
+    <MDI key="Band_69">FLAASH (Layer (Gainoff (Band 69:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (677.805908 Nanometers)</MDI>
+    <MDI key="Band_6">FLAASH (Layer (Gainoff (Band 6:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (408.424805 Nanometers)</MDI>
+    <MDI key="Band_70">FLAASH (Layer (Gainoff (Band 70:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (682.081787 Nanometers)</MDI>
+    <MDI key="Band_71">FLAASH (Layer (Gainoff (Band 71:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (686.357727 Nanometers)</MDI>
+    <MDI key="Band_72">FLAASH (Layer (Gainoff (Band 72:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (690.633606 Nanometers)</MDI>
+    <MDI key="Band_73">FLAASH (Layer (Gainoff (Band 73:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (694.909485 Nanometers)</MDI>
+    <MDI key="Band_74">FLAASH (Layer (Gainoff (Band 74:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (699.185425 Nanometers)</MDI>
+    <MDI key="Band_75">FLAASH (Layer (Gainoff (Band 75:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (703.461304 Nanometers)</MDI>
+    <MDI key="Band_76">FLAASH (Layer (Gainoff (Band 76:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (707.737183 Nanometers)</MDI>
+    <MDI key="Band_77">FLAASH (Layer (Gainoff (Band 77:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (712.013000 Nanometers)</MDI>
+    <MDI key="Band_78">FLAASH (Layer (Gainoff (Band 78:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (716.288879 Nanometers)</MDI>
+    <MDI key="Band_79">FLAASH (Layer (Gainoff (Band 79:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (720.564819 Nanometers)</MDI>
+    <MDI key="Band_7">FLAASH (Layer (Gainoff (Band 7:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (412.700714 Nanometers)</MDI>
+    <MDI key="Band_80">FLAASH (Layer (Gainoff (Band 80:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (724.840698 Nanometers)</MDI>
+    <MDI key="Band_81">FLAASH (Layer (Gainoff (Band 81:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (729.116577 Nanometers)</MDI>
+    <MDI key="Band_82">FLAASH (Layer (Gainoff (Band 82:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (733.392517 Nanometers)</MDI>
+    <MDI key="Band_83">FLAASH (Layer (Gainoff (Band 83:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (737.668396 Nanometers)</MDI>
+    <MDI key="Band_84">FLAASH (Layer (Gainoff (Band 84:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (741.944275 Nanometers)</MDI>
+    <MDI key="Band_85">FLAASH (Layer (Gainoff (Band 85:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (746.220215 Nanometers)</MDI>
+    <MDI key="Band_86">FLAASH (Layer (Gainoff (Band 86:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (750.496094 Nanometers)</MDI>
+    <MDI key="Band_87">FLAASH (Layer (Gainoff (Band 87:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (754.771973 Nanometers)</MDI>
+    <MDI key="Band_88">FLAASH (Layer (Gainoff (Band 88:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (759.047791 Nanometers)</MDI>
+    <MDI key="Band_89">FLAASH (Layer (Gainoff (Band 89:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (763.323730 Nanometers)</MDI>
+    <MDI key="Band_8">FLAASH (Layer (Gainoff (Band 8:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (416.976593 Nanometers)</MDI>
+    <MDI key="Band_90">FLAASH (Layer (Gainoff (Band 90:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (767.599609 Nanometers)</MDI>
+    <MDI key="Band_91">FLAASH (Layer (Gainoff (Band 91:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (771.875488 Nanometers)</MDI>
+    <MDI key="Band_92">FLAASH (Layer (Gainoff (Band 92:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (776.151428 Nanometers)</MDI>
+    <MDI key="Band_93">FLAASH (Layer (Gainoff (Band 93:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (780.427307 Nanometers)</MDI>
+    <MDI key="Band_94">FLAASH (Layer (Gainoff (Band 94:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (784.703186 Nanometers)</MDI>
+    <MDI key="Band_95">FLAASH (Layer (Gainoff (Band 95:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (788.979126 Nanometers)</MDI>
+    <MDI key="Band_96">FLAASH (Layer (Gainoff (Band 96:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (793.255005 Nanometers)</MDI>
+    <MDI key="Band_97">FLAASH (Layer (Gainoff (Band 97:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (797.530884 Nanometers)</MDI>
+    <MDI key="Band_98">FLAASH (Layer (Gainoff (Band 98:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (801.806702 Nanometers)</MDI>
+    <MDI key="Band_99">FLAASH (Layer (Gainoff (Band 99:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (806.082581 Nanometers)</MDI>
+    <MDI key="Band_9">FLAASH (Layer (Gainoff (Band 9:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (421.252502 Nanometers)</MDI>
+  </Metadata>
+  <Metadata domain="Esri">
+    <MDI key="PyramidResamplingType">NEAREST</MDI>
+  </Metadata>
+  <PAMRasterBand band="1">
+    <Description>FLAASH (Layer (Gainoff (Band 1:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (387.045288 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">387.045288</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="2">
+    <Description>FLAASH (Layer (Gainoff (Band 2:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (391.321198 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">391.321198</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="3">
+    <Description>FLAASH (Layer (Gainoff (Band 3:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (395.597107 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">395.597107</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="4">
+    <Description>FLAASH (Layer (Gainoff (Band 4:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (399.872986 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">399.872986</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="5">
+    <Description>FLAASH (Layer (Gainoff (Band 5:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (404.148895 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">404.148895</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="6">
+    <Description>FLAASH (Layer (Gainoff (Band 6:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (408.424805 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">408.424805</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="7">
+    <Description>FLAASH (Layer (Gainoff (Band 7:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (412.700714 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">412.700714</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="8">
+    <Description>FLAASH (Layer (Gainoff (Band 8:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (416.976593 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">416.976593</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="9">
+    <Description>FLAASH (Layer (Gainoff (Band 9:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (421.252502 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">421.252502</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="10">
+    <Description>FLAASH (Layer (Gainoff (Band 10:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (425.528412 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">425.528412</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="11">
+    <Description>FLAASH (Layer (Gainoff (Band 11:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (429.804199 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">429.804199</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="12">
+    <Description>FLAASH (Layer (Gainoff (Band 12:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (434.080109 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">434.080109</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="13">
+    <Description>FLAASH (Layer (Gainoff (Band 13:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (438.355988 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">438.355988</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="14">
+    <Description>FLAASH (Layer (Gainoff (Band 14:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (442.631897 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">442.631897</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="15">
+    <Description>FLAASH (Layer (Gainoff (Band 15:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (446.907806 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">446.907806</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="16">
+    <Description>FLAASH (Layer (Gainoff (Band 16:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (451.183685 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">451.183685</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="17">
+    <Description>FLAASH (Layer (Gainoff (Band 17:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (455.459595 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">455.459595</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="18">
+    <Description>FLAASH (Layer (Gainoff (Band 18:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (459.735504 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">459.735504</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="19">
+    <Description>FLAASH (Layer (Gainoff (Band 19:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (464.011414 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">464.011414</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="20">
+    <Description>FLAASH (Layer (Gainoff (Band 20:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (468.287292 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">468.287292</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="21">
+    <Description>FLAASH (Layer (Gainoff (Band 21:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (472.563202 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">472.563202</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="22">
+    <Description>FLAASH (Layer (Gainoff (Band 22:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (476.838989 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">476.838989</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="23">
+    <Description>FLAASH (Layer (Gainoff (Band 23:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (481.114899 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">481.114899</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="24">
+    <Description>FLAASH (Layer (Gainoff (Band 24:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (485.390808 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">485.390808</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="25">
+    <Description>FLAASH (Layer (Gainoff (Band 25:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (489.666687 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">489.666687</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="26">
+    <Description>FLAASH (Layer (Gainoff (Band 26:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (493.942596 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">493.942596</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="27">
+    <Description>FLAASH (Layer (Gainoff (Band 27:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (498.218506 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">498.218506</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="28">
+    <Description>FLAASH (Layer (Gainoff (Band 28:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (502.494385 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">502.494385</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="29">
+    <Description>FLAASH (Layer (Gainoff (Band 29:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (506.770294 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">506.770294</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="30">
+    <Description>FLAASH (Layer (Gainoff (Band 30:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (511.046204 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">511.046204</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="31">
+    <Description>FLAASH (Layer (Gainoff (Band 31:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (515.322083 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">515.322083</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="32">
+    <Description>FLAASH (Layer (Gainoff (Band 32:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (519.598022 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">519.598022</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="33">
+    <Description>FLAASH (Layer (Gainoff (Band 33:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (523.873779 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">523.873779</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="34">
+    <Description>FLAASH (Layer (Gainoff (Band 34:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (528.149719 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">528.149719</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="35">
+    <Description>FLAASH (Layer (Gainoff (Band 35:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (532.425598 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">532.425598</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="36">
+    <Description>FLAASH (Layer (Gainoff (Band 36:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (536.701477 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">536.701477</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="37">
+    <Description>FLAASH (Layer (Gainoff (Band 37:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (540.977417 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">540.977417</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="38">
+    <Description>FLAASH (Layer (Gainoff (Band 38:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (545.253296 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">545.253296</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="39">
+    <Description>FLAASH (Layer (Gainoff (Band 39:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (549.529175 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">549.529175</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="40">
+    <Description>FLAASH (Layer (Gainoff (Band 40:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (553.805115 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">553.805115</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="41">
+    <Description>FLAASH (Layer (Gainoff (Band 41:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (558.080994 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">558.080994</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="42">
+    <Description>FLAASH (Layer (Gainoff (Band 42:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (562.356873 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">562.356873</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="43">
+    <Description>FLAASH (Layer (Gainoff (Band 43:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (566.632813 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">566.632813</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="44">
+    <Description>FLAASH (Layer (Gainoff (Band 44:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (570.908630 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">570.908630</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="45">
+    <Description>FLAASH (Layer (Gainoff (Band 45:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (575.184509 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">575.184509</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="46">
+    <Description>FLAASH (Layer (Gainoff (Band 46:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (579.460388 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">579.460388</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="47">
+    <Description>FLAASH (Layer (Gainoff (Band 47:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (583.736328 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">583.736328</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="48">
+    <Description>FLAASH (Layer (Gainoff (Band 48:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (588.012207 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">588.012207</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="49">
+    <Description>FLAASH (Layer (Gainoff (Band 49:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (592.288086 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">592.288086</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="50">
+    <Description>FLAASH (Layer (Gainoff (Band 50:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (596.564026 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">596.564026</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="51">
+    <Description>FLAASH (Layer (Gainoff (Band 51:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (600.839905 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">600.839905</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="52">
+    <Description>FLAASH (Layer (Gainoff (Band 52:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (605.115784 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">605.115784</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="53">
+    <Description>FLAASH (Layer (Gainoff (Band 53:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (609.391724 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">609.391724</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="54">
+    <Description>FLAASH (Layer (Gainoff (Band 54:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (613.667603 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">613.667603</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="55">
+    <Description>FLAASH (Layer (Gainoff (Band 55:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (617.943420 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">617.943420</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="56">
+    <Description>FLAASH (Layer (Gainoff (Band 56:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (622.219299 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">622.219299</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="57">
+    <Description>FLAASH (Layer (Gainoff (Band 57:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (626.495178 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">626.495178</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="58">
+    <Description>FLAASH (Layer (Gainoff (Band 58:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (630.771118 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">630.771118</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="59">
+    <Description>FLAASH (Layer (Gainoff (Band 59:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (635.046997 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">635.046997</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="60">
+    <Description>FLAASH (Layer (Gainoff (Band 60:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (639.322876 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">639.322876</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="61">
+    <Description>FLAASH (Layer (Gainoff (Band 61:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (643.598816 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">643.598816</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="62">
+    <Description>FLAASH (Layer (Gainoff (Band 62:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (647.874695 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">647.874695</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="63">
+    <Description>FLAASH (Layer (Gainoff (Band 63:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (652.150574 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">652.150574</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="64">
+    <Description>FLAASH (Layer (Gainoff (Band 64:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (656.426514 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">656.426514</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="65">
+    <Description>FLAASH (Layer (Gainoff (Band 65:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (660.702393 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">660.702393</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="66">
+    <Description>FLAASH (Layer (Gainoff (Band 66:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (664.978210 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">664.978210</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="67">
+    <Description>FLAASH (Layer (Gainoff (Band 67:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (669.254089 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">669.254089</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="68">
+    <Description>FLAASH (Layer (Gainoff (Band 68:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (673.530029 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">673.530029</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="69">
+    <Description>FLAASH (Layer (Gainoff (Band 69:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (677.805908 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">677.805908</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="70">
+    <Description>FLAASH (Layer (Gainoff (Band 70:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (682.081787 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">682.081787</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="71">
+    <Description>FLAASH (Layer (Gainoff (Band 71:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (686.357727 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">686.357727</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="72">
+    <Description>FLAASH (Layer (Gainoff (Band 72:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (690.633606 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">690.633606</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="73">
+    <Description>FLAASH (Layer (Gainoff (Band 73:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (694.909485 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">694.909485</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="74">
+    <Description>FLAASH (Layer (Gainoff (Band 74:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (699.185425 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">699.185425</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="75">
+    <Description>FLAASH (Layer (Gainoff (Band 75:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (703.461304 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">703.461304</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="76">
+    <Description>FLAASH (Layer (Gainoff (Band 76:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (707.737183 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">707.737183</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="77">
+    <Description>FLAASH (Layer (Gainoff (Band 77:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (712.013000 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">712.013000</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="78">
+    <Description>FLAASH (Layer (Gainoff (Band 78:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (716.288879 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">716.288879</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="79">
+    <Description>FLAASH (Layer (Gainoff (Band 79:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (720.564819 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">720.564819</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="80">
+    <Description>FLAASH (Layer (Gainoff (Band 80:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (724.840698 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">724.840698</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="81">
+    <Description>FLAASH (Layer (Gainoff (Band 81:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (729.116577 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">729.116577</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="82">
+    <Description>FLAASH (Layer (Gainoff (Band 82:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (733.392517 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">733.392517</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="83">
+    <Description>FLAASH (Layer (Gainoff (Band 83:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (737.668396 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">737.668396</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="84">
+    <Description>FLAASH (Layer (Gainoff (Band 84:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (741.944275 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">741.944275</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="85">
+    <Description>FLAASH (Layer (Gainoff (Band 85:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (746.220215 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">746.220215</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="86">
+    <Description>FLAASH (Layer (Gainoff (Band 86:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (750.496094 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">750.496094</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="87">
+    <Description>FLAASH (Layer (Gainoff (Band 87:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (754.771973 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">754.771973</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="88">
+    <Description>FLAASH (Layer (Gainoff (Band 88:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (759.047791 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">759.047791</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="89">
+    <Description>FLAASH (Layer (Gainoff (Band 89:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (763.323730 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">763.323730</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="90">
+    <Description>FLAASH (Layer (Gainoff (Band 90:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (767.599609 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">767.599609</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="91">
+    <Description>FLAASH (Layer (Gainoff (Band 91:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (771.875488 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">771.875488</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="92">
+    <Description>FLAASH (Layer (Gainoff (Band 92:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (776.151428 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">776.151428</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="93">
+    <Description>FLAASH (Layer (Gainoff (Band 93:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (780.427307 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">780.427307</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="94">
+    <Description>FLAASH (Layer (Gainoff (Band 94:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (784.703186 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">784.703186</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="95">
+    <Description>FLAASH (Layer (Gainoff (Band 95:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (788.979126 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">788.979126</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="96">
+    <Description>FLAASH (Layer (Gainoff (Band 96:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (793.255005 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">793.255005</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="97">
+    <Description>FLAASH (Layer (Gainoff (Band 97:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (797.530884 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">797.530884</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="98">
+    <Description>FLAASH (Layer (Gainoff (Band 98:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (801.806702 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">801.806702</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="99">
+    <Description>FLAASH (Layer (Gainoff (Band 99:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (806.082581 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">806.082581</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="100">
+    <Description>FLAASH (Layer (Gainoff (Band 100:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (810.358521 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">810.358521</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="101">
+    <Description>FLAASH (Layer (Gainoff (Band 101:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (814.634399 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">814.634399</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="102">
+    <Description>FLAASH (Layer (Gainoff (Band 102:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (818.910278 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">818.910278</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="103">
+    <Description>FLAASH (Layer (Gainoff (Band 103:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (823.186218 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">823.186218</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="104">
+    <Description>FLAASH (Layer (Gainoff (Band 104:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (827.462097 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">827.462097</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="105">
+    <Description>FLAASH (Layer (Gainoff (Band 105:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (831.737976 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">831.737976</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="106">
+    <Description>FLAASH (Layer (Gainoff (Band 106:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (836.013916 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">836.013916</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="107">
+    <Description>FLAASH (Layer (Gainoff (Band 107:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (840.289795 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">840.289795</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="108">
+    <Description>FLAASH (Layer (Gainoff (Band 108:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (844.565674 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">844.565674</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="109">
+    <Description>FLAASH (Layer (Gainoff (Band 109:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (848.841492 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">848.841492</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="110">
+    <Description>FLAASH (Layer (Gainoff (Band 110:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (853.117371 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">853.117371</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="111">
+    <Description>FLAASH (Layer (Gainoff (Band 111:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (857.393311 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">857.393311</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="112">
+    <Description>FLAASH (Layer (Gainoff (Band 112:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (861.669189 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">861.669189</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="113">
+    <Description>FLAASH (Layer (Gainoff (Band 113:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (865.945129 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">865.945129</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="114">
+    <Description>FLAASH (Layer (Gainoff (Band 114:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (870.221008 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">870.221008</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="115">
+    <Description>FLAASH (Layer (Gainoff (Band 115:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (874.496887 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">874.496887</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="116">
+    <Description>FLAASH (Layer (Gainoff (Band 116:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (878.772827 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">878.772827</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="117">
+    <Description>FLAASH (Layer (Gainoff (Band 117:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (883.048706 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">883.048706</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="118">
+    <Description>FLAASH (Layer (Gainoff (Band 118:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (887.324585 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">887.324585</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="119">
+    <Description>FLAASH (Layer (Gainoff (Band 119:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (891.600525 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">891.600525</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="120">
+    <Description>FLAASH (Layer (Gainoff (Band 120:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (895.876282 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">895.876282</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="121">
+    <Description>FLAASH (Layer (Gainoff (Band 121:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (900.152222 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">900.152222</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="122">
+    <Description>FLAASH (Layer (Gainoff (Band 122:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (904.428101 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">904.428101</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="123">
+    <Description>FLAASH (Layer (Gainoff (Band 123:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (908.703979 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">908.703979</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="124">
+    <Description>FLAASH (Layer (Gainoff (Band 124:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (912.979919 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">912.979919</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="125">
+    <Description>FLAASH (Layer (Gainoff (Band 125:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (917.255798 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">917.255798</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="126">
+    <Description>FLAASH (Layer (Gainoff (Band 126:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (921.531677 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">921.531677</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="127">
+    <Description>FLAASH (Layer (Gainoff (Band 127:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (925.807617 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">925.807617</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="128">
+    <Description>FLAASH (Layer (Gainoff (Band 128:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (930.083496 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">930.083496</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="129">
+    <Description>FLAASH (Layer (Gainoff (Band 129:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (934.359375 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">934.359375</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="130">
+    <Description>FLAASH (Layer (Gainoff (Band 130:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (938.635315 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">938.635315</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="131">
+    <Description>FLAASH (Layer (Gainoff (Band 131:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (942.911072 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">942.911072</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="132">
+    <Description>FLAASH (Layer (Gainoff (Band 132:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (947.187012 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">947.187012</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="133">
+    <Description>FLAASH (Layer (Gainoff (Band 133:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (951.462891 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">951.462891</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="134">
+    <Description>FLAASH (Layer (Gainoff (Band 134:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (955.738770 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">955.738770</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="135">
+    <Description>FLAASH (Layer (Gainoff (Band 135:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (960.014709 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">960.014709</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="136">
+    <Description>FLAASH (Layer (Gainoff (Band 136:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (964.290588 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">964.290588</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="137">
+    <Description>FLAASH (Layer (Gainoff (Band 137:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (968.566528 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">968.566528</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="138">
+    <Description>FLAASH (Layer (Gainoff (Band 138:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (972.842407 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">972.842407</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="139">
+    <Description>FLAASH (Layer (Gainoff (Band 139:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (977.118286 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">977.118286</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="140">
+    <Description>FLAASH (Layer (Gainoff (Band 140:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (981.394226 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">981.394226</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="141">
+    <Description>FLAASH (Layer (Gainoff (Band 141:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (985.670105 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">985.670105</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="142">
+    <Description>FLAASH (Layer (Gainoff (Band 142:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (989.945923 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">989.945923</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="143">
+    <Description>FLAASH (Layer (Gainoff (Band 143:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (994.221802 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">994.221802</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="144">
+    <Description>FLAASH (Layer (Gainoff (Band 144:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (998.497681 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">998.497681</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="145">
+    <Description>FLAASH (Layer (Gainoff (Band 145:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (1002.773987 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1002.773987</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="146">
+    <Description>FLAASH (Layer (Gainoff (Band 146:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (1007.049988 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1007.049988</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="147">
+    <Description>FLAASH (Layer (Gainoff (Band 147:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (1011.325012 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1011.325012</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="148">
+    <Description>FLAASH (Layer (Gainoff (Band 148:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (1015.601013 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1015.601013</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="149">
+    <Description>FLAASH (Layer (Gainoff (Band 149:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (1019.877014 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1019.877014</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="150">
+    <Description>FLAASH (Layer (Gainoff (Band 150:GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760_VN.tif):radvn):ConvertInterleave_output_raster_915738924.dat) (1024.152954 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1024.152954</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="151">
+    <Description>FLAASH (Layer (Gainoff (Band 4:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1034.250000 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1034.250000</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="152">
+    <Description>FLAASH (Layer (Gainoff (Band 5:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1042.666992 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1042.666992</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="153">
+    <Description>FLAASH (Layer (Gainoff (Band 6:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1051.083984 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1051.083984</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="154">
+    <Description>FLAASH (Layer (Gainoff (Band 7:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1059.500000 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1059.500000</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="155">
+    <Description>FLAASH (Layer (Gainoff (Band 8:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1067.916992 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1067.916992</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="156">
+    <Description>FLAASH (Layer (Gainoff (Band 9:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1076.333008 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1076.333008</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="157">
+    <Description>FLAASH (Layer (Gainoff (Band 10:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1084.750000 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1084.750000</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="158">
+    <Description>FLAASH (Layer (Gainoff (Band 11:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1093.166992 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1093.166992</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="159">
+    <Description>FLAASH (Layer (Gainoff (Band 12:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1101.583008 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1101.583008</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="160">
+    <Description>FLAASH (Layer (Gainoff (Band 13:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1110.000000 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1110.000000</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="161">
+    <Description>FLAASH (Layer (Gainoff (Band 14:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1118.416992 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1118.416992</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="162">
+    <Description>FLAASH (Layer (Gainoff (Band 15:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1126.833008 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1126.833008</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="163">
+    <Description>FLAASH (Layer (Gainoff (Band 16:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1135.250000 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1135.250000</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="164">
+    <Description>FLAASH (Layer (Gainoff (Band 17:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1143.666016 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1143.666016</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="165">
+    <Description>FLAASH (Layer (Gainoff (Band 18:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1152.083008 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1152.083008</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="166">
+    <Description>FLAASH (Layer (Gainoff (Band 19:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1160.500000 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1160.500000</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="167">
+    <Description>FLAASH (Layer (Gainoff (Band 20:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1168.916016 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1168.916016</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="168">
+    <Description>FLAASH (Layer (Gainoff (Band 21:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1177.333008 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1177.333008</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="169">
+    <Description>FLAASH (Layer (Gainoff (Band 22:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1185.750000 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1185.750000</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="170">
+    <Description>FLAASH (Layer (Gainoff (Band 23:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1194.166016 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1194.166016</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="171">
+    <Description>FLAASH (Layer (Gainoff (Band 24:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1202.583008 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1202.583008</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="172">
+    <Description>FLAASH (Layer (Gainoff (Band 25:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1210.999023 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1210.999023</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="173">
+    <Description>FLAASH (Layer (Gainoff (Band 26:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1219.416016 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1219.416016</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="174">
+    <Description>FLAASH (Layer (Gainoff (Band 27:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1227.833008 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1227.833008</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="175">
+    <Description>FLAASH (Layer (Gainoff (Band 28:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1236.249023 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1236.249023</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="176">
+    <Description>FLAASH (Layer (Gainoff (Band 29:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1244.666016 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1244.666016</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="177">
+    <Description>FLAASH (Layer (Gainoff (Band 30:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1253.083008 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1253.083008</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="178">
+    <Description>FLAASH (Layer (Gainoff (Band 31:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1261.499023 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1261.499023</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="179">
+    <Description>FLAASH (Layer (Gainoff (Band 32:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1269.916016 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1269.916016</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="180">
+    <Description>FLAASH (Layer (Gainoff (Band 33:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1278.332031 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1278.332031</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="181">
+    <Description>FLAASH (Layer (Gainoff (Band 34:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1286.749023 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1286.749023</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="182">
+    <Description>FLAASH (Layer (Gainoff (Band 35:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1295.166016 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1295.166016</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="183">
+    <Description>FLAASH (Layer (Gainoff (Band 36:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1303.582031 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1303.582031</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="184">
+    <Description>FLAASH (Layer (Gainoff (Band 37:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1311.999023 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1311.999023</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="185">
+    <Description>FLAASH (Layer (Gainoff (Band 38:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1320.416016 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1320.416016</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="186">
+    <Description>FLAASH (Layer (Gainoff (Band 39:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1328.832031 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1328.832031</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="187">
+    <Description>FLAASH (Layer (Gainoff (Band 40:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1337.249023 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1337.249023</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="188">
+    <Description>FLAASH (Layer (Gainoff (Band 41:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1345.665039 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1345.665039</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="189">
+    <Description>FLAASH (Layer (Gainoff (Band 52:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1438.248047 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1438.248047</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="190">
+    <Description>FLAASH (Layer (Gainoff (Band 53:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1446.665039 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1446.665039</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="191">
+    <Description>FLAASH (Layer (Gainoff (Band 54:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1455.082031 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1455.082031</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="192">
+    <Description>FLAASH (Layer (Gainoff (Band 55:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1463.498047 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1463.498047</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="193">
+    <Description>FLAASH (Layer (Gainoff (Band 56:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1471.915039 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1471.915039</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="194">
+    <Description>FLAASH (Layer (Gainoff (Band 57:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1480.332031 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1480.332031</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="195">
+    <Description>FLAASH (Layer (Gainoff (Band 58:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1488.748047 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1488.748047</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="196">
+    <Description>FLAASH (Layer (Gainoff (Band 59:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1497.165039 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1497.165039</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="197">
+    <Description>FLAASH (Layer (Gainoff (Band 60:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1505.581055 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1505.581055</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="198">
+    <Description>FLAASH (Layer (Gainoff (Band 61:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1513.998047 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1513.998047</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="199">
+    <Description>FLAASH (Layer (Gainoff (Band 62:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1522.415039 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1522.415039</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="200">
+    <Description>FLAASH (Layer (Gainoff (Band 63:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1530.831055 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1530.831055</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="201">
+    <Description>FLAASH (Layer (Gainoff (Band 64:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1539.248047 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1539.248047</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="202">
+    <Description>FLAASH (Layer (Gainoff (Band 65:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1547.665039 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1547.665039</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="203">
+    <Description>FLAASH (Layer (Gainoff (Band 66:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1556.081055 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1556.081055</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="204">
+    <Description>FLAASH (Layer (Gainoff (Band 67:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1564.498047 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1564.498047</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="205">
+    <Description>FLAASH (Layer (Gainoff (Band 68:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1572.913940 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1572.913940</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="206">
+    <Description>FLAASH (Layer (Gainoff (Band 69:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1581.331055 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1581.331055</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="207">
+    <Description>FLAASH (Layer (Gainoff (Band 70:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1589.748047 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1589.748047</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="208">
+    <Description>FLAASH (Layer (Gainoff (Band 71:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1598.163940 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1598.163940</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="209">
+    <Description>FLAASH (Layer (Gainoff (Band 72:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1606.581055 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1606.581055</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="210">
+    <Description>FLAASH (Layer (Gainoff (Band 73:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1614.998047 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1614.998047</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="211">
+    <Description>FLAASH (Layer (Gainoff (Band 74:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1623.413940 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1623.413940</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="212">
+    <Description>FLAASH (Layer (Gainoff (Band 75:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1631.831055 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1631.831055</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="213">
+    <Description>FLAASH (Layer (Gainoff (Band 76:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1640.246948 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1640.246948</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="214">
+    <Description>FLAASH (Layer (Gainoff (Band 77:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1648.663940 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1648.663940</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="215">
+    <Description>FLAASH (Layer (Gainoff (Band 78:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1657.081055 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1657.081055</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="216">
+    <Description>FLAASH (Layer (Gainoff (Band 79:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1665.496948 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1665.496948</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="217">
+    <Description>FLAASH (Layer (Gainoff (Band 80:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1673.913940 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1673.913940</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="218">
+    <Description>FLAASH (Layer (Gainoff (Band 81:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1682.331055 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1682.331055</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="219">
+    <Description>FLAASH (Layer (Gainoff (Band 82:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1690.746948 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1690.746948</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="220">
+    <Description>FLAASH (Layer (Gainoff (Band 83:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1699.163940 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1699.163940</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="221">
+    <Description>FLAASH (Layer (Gainoff (Band 84:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1707.579956 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1707.579956</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="222">
+    <Description>FLAASH (Layer (Gainoff (Band 85:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1715.996948 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1715.996948</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="223">
+    <Description>FLAASH (Layer (Gainoff (Band 86:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1724.413940 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1724.413940</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="224">
+    <Description>FLAASH (Layer (Gainoff (Band 87:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1732.829956 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1732.829956</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="225">
+    <Description>FLAASH (Layer (Gainoff (Band 88:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1741.246948 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1741.246948</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="226">
+    <Description>FLAASH (Layer (Gainoff (Band 89:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1749.663940 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1749.663940</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="227">
+    <Description>FLAASH (Layer (Gainoff (Band 90:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1758.079956 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1758.079956</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="228">
+    <Description>FLAASH (Layer (Gainoff (Band 91:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1766.496948 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1766.496948</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="229">
+    <Description>FLAASH (Layer (Gainoff (Band 92:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1774.912964 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1774.912964</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="230">
+    <Description>FLAASH (Layer (Gainoff (Band 93:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1783.329956 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1783.329956</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="231">
+    <Description>FLAASH (Layer (Gainoff (Band 94:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1791.746948 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1791.746948</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="232">
+    <Description>FLAASH (Layer (Gainoff (Band 95:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1800.162964 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1800.162964</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="233">
+    <Description>FLAASH (Layer (Gainoff (Band 96:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1808.579956 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1808.579956</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="234">
+    <Description>FLAASH (Layer (Gainoff (Band 97:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1816.996948 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1816.996948</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="235">
+    <Description>FLAASH (Layer (Gainoff (Band 98:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1825.412964 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1825.412964</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="236">
+    <Description>FLAASH (Layer (Gainoff (Band 110:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1926.412964 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1926.412964</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="237">
+    <Description>FLAASH (Layer (Gainoff (Band 111:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1934.828979 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1934.828979</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="238">
+    <Description>FLAASH (Layer (Gainoff (Band 112:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1943.245972 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1943.245972</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="239">
+    <Description>FLAASH (Layer (Gainoff (Band 113:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1951.662964 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1951.662964</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="240">
+    <Description>FLAASH (Layer (Gainoff (Band 114:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1960.078979 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1960.078979</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="241">
+    <Description>FLAASH (Layer (Gainoff (Band 115:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1968.495972 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1968.495972</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="242">
+    <Description>FLAASH (Layer (Gainoff (Band 116:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1976.912964 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1976.912964</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="243">
+    <Description>FLAASH (Layer (Gainoff (Band 117:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1985.328979 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1985.328979</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="244">
+    <Description>FLAASH (Layer (Gainoff (Band 118:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (1993.745972 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">1993.745972</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="245">
+    <Description>FLAASH (Layer (Gainoff (Band 119:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2002.161987 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2002.161987</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="246">
+    <Description>FLAASH (Layer (Gainoff (Band 120:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2010.578979 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2010.578979</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="247">
+    <Description>FLAASH (Layer (Gainoff (Band 121:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2018.995972 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2018.995972</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="248">
+    <Description>FLAASH (Layer (Gainoff (Band 122:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2027.411987 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2027.411987</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="249">
+    <Description>FLAASH (Layer (Gainoff (Band 123:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2035.828979 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2035.828979</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="250">
+    <Description>FLAASH (Layer (Gainoff (Band 124:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2044.245972 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2044.245972</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="251">
+    <Description>FLAASH (Layer (Gainoff (Band 125:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2052.662109 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2052.662109</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="252">
+    <Description>FLAASH (Layer (Gainoff (Band 126:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2061.079102 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2061.079102</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="253">
+    <Description>FLAASH (Layer (Gainoff (Band 127:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2069.495117 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2069.495117</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="254">
+    <Description>FLAASH (Layer (Gainoff (Band 128:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2077.912109 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2077.912109</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="255">
+    <Description>FLAASH (Layer (Gainoff (Band 129:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2086.329102 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2086.329102</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="256">
+    <Description>FLAASH (Layer (Gainoff (Band 130:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2094.745117 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2094.745117</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="257">
+    <Description>FLAASH (Layer (Gainoff (Band 131:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2103.162109 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2103.162109</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="258">
+    <Description>FLAASH (Layer (Gainoff (Band 132:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2111.579102 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2111.579102</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="259">
+    <Description>FLAASH (Layer (Gainoff (Band 133:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2119.995117 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2119.995117</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="260">
+    <Description>FLAASH (Layer (Gainoff (Band 134:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2128.412109 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2128.412109</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="261">
+    <Description>FLAASH (Layer (Gainoff (Band 135:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2136.827881 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2136.827881</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="262">
+    <Description>FLAASH (Layer (Gainoff (Band 136:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2145.245117 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2145.245117</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="263">
+    <Description>FLAASH (Layer (Gainoff (Band 137:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2153.662109 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2153.662109</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="264">
+    <Description>FLAASH (Layer (Gainoff (Band 138:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2162.077881 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2162.077881</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="265">
+    <Description>FLAASH (Layer (Gainoff (Band 139:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2170.495117 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2170.495117</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="266">
+    <Description>FLAASH (Layer (Gainoff (Band 140:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2178.912109 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2178.912109</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="267">
+    <Description>FLAASH (Layer (Gainoff (Band 141:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2187.327881 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2187.327881</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="268">
+    <Description>FLAASH (Layer (Gainoff (Band 142:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2195.745117 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2195.745117</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="269">
+    <Description>FLAASH (Layer (Gainoff (Band 143:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2204.160889 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2204.160889</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="270">
+    <Description>FLAASH (Layer (Gainoff (Band 144:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2212.577881 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2212.577881</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="271">
+    <Description>FLAASH (Layer (Gainoff (Band 145:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2220.995117 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2220.995117</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="272">
+    <Description>FLAASH (Layer (Gainoff (Band 146:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2229.410889 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2229.410889</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="273">
+    <Description>FLAASH (Layer (Gainoff (Band 147:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2237.827881 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2237.827881</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="274">
+    <Description>FLAASH (Layer (Gainoff (Band 148:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2246.245117 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2246.245117</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="275">
+    <Description>FLAASH (Layer (Gainoff (Band 149:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2254.660889 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2254.660889</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="276">
+    <Description>FLAASH (Layer (Gainoff (Band 150:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2263.077881 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2263.077881</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="277">
+    <Description>FLAASH (Layer (Gainoff (Band 151:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2271.493896 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2271.493896</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="278">
+    <Description>FLAASH (Layer (Gainoff (Band 152:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2279.910889 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2279.910889</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="279">
+    <Description>FLAASH (Layer (Gainoff (Band 153:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2288.327881 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2288.327881</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="280">
+    <Description>FLAASH (Layer (Gainoff (Band 154:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2296.743896 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2296.743896</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="281">
+    <Description>FLAASH (Layer (Gainoff (Band 155:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2305.160889 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2305.160889</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="282">
+    <Description>FLAASH (Layer (Gainoff (Band 156:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2313.577881 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2313.577881</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="283">
+    <Description>FLAASH (Layer (Gainoff (Band 157:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2321.993896 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2321.993896</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="284">
+    <Description>FLAASH (Layer (Gainoff (Band 158:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2330.410889 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2330.410889</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="285">
+    <Description>FLAASH (Layer (Gainoff (Band 159:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2338.826904 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2338.826904</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="286">
+    <Description>FLAASH (Layer (Gainoff (Band 160:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2347.243896 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2347.243896</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="287">
+    <Description>FLAASH (Layer (Gainoff (Band 161:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2355.660889 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2355.660889</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="288">
+    <Description>FLAASH (Layer (Gainoff (Band 162:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2364.076904 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2364.076904</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="289">
+    <Description>FLAASH (Layer (Gainoff (Band 163:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2372.493896 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2372.493896</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="290">
+    <Description>FLAASH (Layer (Gainoff (Band 164:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2380.910889 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2380.910889</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="291">
+    <Description>FLAASH (Layer (Gainoff (Band 165:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2389.326904 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2389.326904</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="292">
+    <Description>FLAASH (Layer (Gainoff (Band 166:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2397.743896 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2397.743896</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="293">
+    <Description>FLAASH (Layer (Gainoff (Band 167:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2406.159912 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2406.159912</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="294">
+    <Description>FLAASH (Layer (Gainoff (Band 168:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2414.576904 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2414.576904</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="295">
+    <Description>FLAASH (Layer (Gainoff (Band 169:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2422.993896 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2422.993896</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="296">
+    <Description>FLAASH (Layer (Gainoff (Band 170:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2431.409912 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2431.409912</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="297">
+    <Description>FLAASH (Layer (Gainoff (Band 171:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2439.826904 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2439.826904</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="298">
+    <Description>FLAASH (Layer (Gainoff (Band 172:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2448.243896 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2448.243896</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="299">
+    <Description>FLAASH (Layer (Gainoff (Band 173:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2456.659912 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2456.659912</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="300">
+    <Description>FLAASH (Layer (Gainoff (Band 174:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2465.076904 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2465.076904</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="301">
+    <Description>FLAASH (Layer (Gainoff (Band 175:sw_process.tiff):radsw):ConvertInterleave_output_raster_915738924.dat) (2473.493896 Nanometers)</Description>
+    <Metadata>
+      <MDI key="Wavelength">2473.493896</MDI>
+    </Metadata>
+  </PAMRasterBand>
+</PAMDataset>

@@ -1,0 +1,105 @@
+{
+  "format": 1,
+  "dataset": "GF5B",
+  "sourceFormat": "ENVI",
+  "excluded": [
+    "*_memmap.tmp"
+  ],
+  "totalBytes": 4366694432,
+  "files": [
+    {
+      "name": "GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760",
+      "bytes": 3715895568,
+      "sha256": "8c3a03cba2f71688ea616f5d142ed0dc8b5959191baa05e3a875dc4c69e7bd53",
+      "parts": [
+        {
+          "path": "GF5B/GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760.parts/GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760.part001",
+          "bytes": 1610612736,
+          "sha256": "582ad9f74dd24c29a7be4f0b10994bc25f3824b543f7694c9c0c92228619daf9"
+        },
+        {
+          "path": "GF5B/GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760.parts/GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760.part002",
+          "bytes": 1610612736,
+          "sha256": "a1a1d7b714ef23fc3160fb7ffb6b47668e92aac857f2ba40a81785502acd1019"
+        },
+        {
+          "path": "GF5B/GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760.parts/GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760.part003",
+          "bytes": 494670096,
+          "sha256": "de8a332141407aec58f8c4f76c7fcf4ae38c2c2f67fbbc64f25b709dc7a197a7"
+        }
+      ]
+    },
+    {
+      "name": "GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760.aux.xml",
+      "bytes": 145433,
+      "sha256": "e6c9b86a10dbd4764fbd2b30d296155c0bb69635b0468c42ad09ffcfef9df631",
+      "parts": [
+        {
+          "path": "GF5B/GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760.aux.xml",
+          "bytes": 145433,
+          "sha256": "e6c9b86a10dbd4764fbd2b30d296155c0bb69635b0468c42ad09ffcfef9df631"
+        }
+      ]
+    },
+    {
+      "name": "GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760.enp",
+      "bytes": 9243582,
+      "sha256": "81d5ab3c2d5c92e65f08cd6eb434080dd1b94ecc4ffb5ee83f81533093c1a9b1",
+      "parts": [
+        {
+          "path": "GF5B/GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760.enp",
+          "bytes": 9243582,
+          "sha256": "81d5ab3c2d5c92e65f08cd6eb434080dd1b94ecc4ffb5ee83f81533093c1a9b1"
+        }
+      ]
+    },
+    {
+      "name": "GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760.enp.aux.xml",
+      "bytes": 145433,
+      "sha256": "e6c9b86a10dbd4764fbd2b30d296155c0bb69635b0468c42ad09ffcfef9df631",
+      "parts": [
+        {
+          "path": "GF5B/GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760.enp.aux.xml",
+          "bytes": 145433,
+          "sha256": "e6c9b86a10dbd4764fbd2b30d296155c0bb69635b0468c42ad09ffcfef9df631"
+        }
+      ]
+    },
+    {
+      "name": "GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760.enp.ovr",
+      "bytes": 4138890,
+      "sha256": "7f3b203b3cd09e1ed4fb315f0a2d0a3b22fd16e81bd4a880462675b21bcb2f0d",
+      "parts": [
+        {
+          "path": "GF5B/GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760.enp.ovr",
+          "bytes": 4138890,
+          "sha256": "7f3b203b3cd09e1ed4fb315f0a2d0a3b22fd16e81bd4a880462675b21bcb2f0d"
+        }
+      ]
+    },
+    {
+      "name": "GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760.hdr",
+      "bytes": 47585,
+      "sha256": "6a086fa41af3ba27f709f78dcbdde21e689bb05d0666d10c3b99f3aa3fcc493d",
+      "parts": [
+        {
+          "path": "GF5B/GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760.hdr",
+          "bytes": 47585,
+          "sha256": "6a086fa41af3ba27f709f78dcbdde21e689bb05d0666d10c3b99f3aa3fcc493d"
+        }
+      ]
+    },
+    {
+      "name": "GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760.ovr",
+      "bytes": 637077941,
+      "sha256": "081d70746ac90377ec02bcf7e64abcb353583414d2597bdb4638785c47489e51",
+      "parts": [
+        {
+          "path": "GF5B/GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760.ovr",
+          "bytes": 637077941,
+          "sha256": "081d70746ac90377ec02bcf7e64abcb353583414d2597bdb4638785c47489e51"
+        }
+      ]
+    }
+  ]
+}

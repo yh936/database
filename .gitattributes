@@ -1,0 +1,2 @@
+GF5B/GF5B_AHSI_E84.6_N43.1_20220803_004809_L10000182760.ovr filter=lfs diff=lfs merge=lfs -text
+*.part* filter=lfs diff=lfs merge=lfs -text
